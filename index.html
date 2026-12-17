@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONE PANEL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b100d;color:white;font-family:Arial,sans-serif}
+header{background:#14251a;padding:22px;color:#55e58a}
+header h1{margin:0}
+header p{color:#b5c9b9}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:15px}
+button{background:#19291e;color:white;border:1px solid #315b3d;padding:17px;border-radius:12px;font-size:15px}
+button:active{background:#245b35}
+main{padding:15px}
+.card{background:#15231a;padding:18px;border-radius:14px;margin-bottom:12px;border:1px solid #294332}
+h2{color:#55e58a}
+.green{color:#55e58a}
+footer{text-align:center;color:#829488;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>ONE PANEL 🇷🇴</h1>
+<p>ONE I ROMANIA RP</p>
+</header>
+<nav>
+<button onclick="show('Dashboard')">🏠 Dashboard</button>
+<button onclick="show('Discord')">💬 Discord</button>
+<button onclick="show('Staff')">👮 Staff</button>
+<button onclick="show('Servere Builder')">🛠️ Servere Builder</button>
+<button onclick="show('Roluri')">🎭 Roluri</button>
+<button onclick="show('Admin')">⚙️ Admin</button>
+</nav>
+<main id="content">
+<div class="card">
+<h2>Dashboard</h2>
+<p>Bine ai venit în ONE PANEL!</p>
+<p class="green">● ONE PANEL creat cu succes</p>
+</div>
+<div class="card">
+<h2>ONE STAFF</h2>
+<p>Administrare echipă și personal.</p>
+</div>
+<div class="card">
+<h2>ONE COMMUNITY</h2>
+<p>ONE I ROMANIA RP 🇷🇴</p>
+</div>
+</main>
+<footer>ONE PANEL © 2026</footer>
+<script>
+function show(page){
+document.getElementById('content').innerHTML=
+'<div class="card"><h2>'+page+'</h2><p>Bine ai venit în secțiunea '+page+'!</p><p class="green">ONE I ROMANIA RP 🇷🇴</p></div>';
+}
+</script>
+</body>
+</html>
